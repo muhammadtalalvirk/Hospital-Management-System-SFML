@@ -1,0 +1,55 @@
+# ==========================================
+# Prerequisites / Compiled Object Files
+# ==========================================
+*.o
+*.obj
+*.gch
+*.pch
+
+# ==========================================
+# Compiled Outputs (Executables & Libraries)
+# ==========================================
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+# Un-comment the line below if you are NOT storing your SFML .dlls in the repo
+# *.dll 
+
+# ==========================================
+# Project Build Directories
+# ==========================================
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+cmake-build-debug/
+cmake-build-release/
+out/
+
+# ==========================================
+# IDE Specific Files
+# ==========================================
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.idb
+*.ncb
+*.sdf
+*.opensdf
+
+# VS Code
+.vscode/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+Thumbs.db
